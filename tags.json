@@ -1,0 +1,28 @@
+{
+  "tags": {
+    "sample_project": {
+      "color": "#d66b9b"
+    },
+    "within_dss:Basics": {
+      "color": "#a088bd"
+    },
+    "downloads": {
+      "color": "#de1ea5"
+    },
+    "SAMPLE_PROJECT": {
+      "color": "#1ac2ab"
+    },
+    "sample": {
+      "color": "#123883"
+    },
+    "sa": {
+      "color": "#FFD83D"
+    },
+    "gallery": {
+      "color": "#FFD83D"
+    },
+    "creator_admin": {
+      "color": "#1ac2ab"
+    }
+  }
+}
